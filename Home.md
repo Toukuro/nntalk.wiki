@@ -1,1 +1,1 @@
-Welcome to the nntalk wiki!
+- [[認識についての考察]]
